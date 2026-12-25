@@ -352,3 +352,14 @@ th { background: #593522; color: #ffffff; }
     .nav-links.open { display: flex; }
     .product-container { grid-template-columns: 1fr; }
 }
+
+/* Menu page */
+.products h1 { font-size: 36px; margin-bottom: 15px; color: #75452e; }
+.product-card { display: flex; flex-direction: column; gap: 0.5rem; }
+.product-card .price { font-weight: bold; color: #593522; font-size: 1.1rem; margin-top: auto; }
+.order-button { border: 0; cursor: pointer; font-size: 1rem; }
+.order-section { padding: 20px 8% 60px; max-width: 46rem; margin: 0 auto; }
+.contact-form-container select { padding: 12px; margin-bottom: 18px; border: 1px solid #7a6a5c; border-radius: 5px; font-size: 15px; background: #ffffff; color: #4b3025; }
+select:focus { outline: 3px solid #b35c00; outline-offset: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 640px) { .order-section { padding: 10px 15px 40px; } .products h1 { font-size: 28px; } }
